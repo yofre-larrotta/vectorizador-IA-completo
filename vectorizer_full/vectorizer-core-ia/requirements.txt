@@ -1,0 +1,9 @@
+torch
+torchvision
+diffvg
+opencv-python
+numpy
+Pillow
+segment-anything
+tqdm
+svgwrite

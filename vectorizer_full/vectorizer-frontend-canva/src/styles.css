@@ -1,0 +1,8 @@
+:root{--bg:#0f172a;--accent:#ff7a00;--card:#071028;--text:#e6eef8}
+body{margin:0;font-family:Inter,system-ui,Arial;background:var(--bg);color:var(--text)}
+.app{max-width:1200px;margin:24px auto;padding:16px;background:var(--card);border-radius:12px}
+.header{display:flex;align-items:center;justify-content:space-between}
+.main{display:grid;grid-template-columns:220px 1fr;gap:16px;margin-top:16px}
+.sidebar{background:rgba(255,255,255,0.02);padding:12px;border-radius:8px}
+.editor{background:rgba(255,255,255,0.01);padding:16px;border-radius:8px;min-height:400px}
+.canvas-preview{border:1px dashed rgba(255,255,255,0.04);height:320px;display:flex;align-items:center;justify-content:center}

@@ -1,0 +1,27 @@
+name: CI & Deploy
+
+on:
+  push:
+    branches: [ main ]
+  workflow_dispatch:
+
+jobs:
+  test-and-deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v3
+      - name: Set up Python
+        uses: actions/setup-python@v4
+        with:
+          python-version: '3.11'
+      - name: Install deps
+        run: |
+          pip install -r requirements.txt
+      - name: Lint (optional)
+        run: echo "Add linters here"
+      - name: Deploy to Railway (requires RAILWAY_TOKEN secret)
+        uses: railwayapp/railway-action@v1.2.0
+        with:
+          railwayToken: ${{ secrets.RAILWAY_TOKEN }}
+          serviceName: vectorizer-api
+          environment: production

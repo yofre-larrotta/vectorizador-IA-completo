@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+python-multipart
+Pillow
+numpy
+opencv-python
+svgwrite
+sqlalchemy
+databases
+alembic
+python-jose[cryptography]
+passlib[bcrypt]
+python-dotenv
